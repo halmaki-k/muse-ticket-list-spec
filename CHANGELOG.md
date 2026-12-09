@@ -1,0 +1,39 @@
+# Changelog
+
+All notable changes to this specification package will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-12-09
+
+### Added
+
+- Initial release of the ticket list specification package.
+- `SPEC.md`: full specification of the ticket list Space — Gmail-driven
+  registration with no manual add UI, data model (tickets, venues,
+  saved places, favorite idols, favorite changes, fetch requests),
+  duplicate checking with whitespace-insensitive event names and
+  order-number matching, the mobile-web Gmail URL form that actually
+  opens the original confirmation email (with the link forms that do
+  not work, verified on device), upcoming/finished tabs with
+  10/30/50/100-or-year display ranges and no "show all", a fully fixed
+  top bar, manual-only dark mode, travel time with door-to-door legs,
+  timetable auto-import that reads the first two carousel images,
+  booth chips, after-show merchandise handling, a live-day timetable
+  modal, the NOW-row graphic-equalizer background with no NEXT outline,
+  and favorite-idol sync to the assistant and Feed.
+- `reference/`: reference components written against the specification
+  (`NowEqualizerBackground`, `TimetableList`), an actions type stub,
+  and `actions-contract.md` defining the server action contracts.
+- `acceptance-tests/ACCEPTANCE_TESTS.md`: sixteen acceptance test cases
+  covering duplicate checking, the original-email link form, tab and
+  year display ranges, the fixed top bar, manual-only dark mode,
+  carousel-image timetable import, after-show merchandise, booths,
+  the NOW equalizer density, favorite name normalization, and travel
+  time display.
+- Bilingual README (`README.md` in English, `README.ja.md` in Japanese),
+  including install notes: Gmail connection required, non-real-time
+  imports, missing amounts, per-user Gmail `<mp-id>` setup, and
+  Japan route-search constraints.
+- MIT License.
