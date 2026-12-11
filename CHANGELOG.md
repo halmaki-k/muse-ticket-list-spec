@@ -5,6 +5,14 @@ All notable changes to this specification package will be documented in this fil
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- TIGET as a covered booking site (event page URL form
+  `https://tiget.net/events/<id>`), with a note that a missing site in the
+  scan list silently drops tickets — one real ticket was missed this way.
+
 ## [1.0.0] - 2026-12-09
 
 ### Added

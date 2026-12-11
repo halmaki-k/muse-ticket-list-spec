@@ -37,7 +37,7 @@
 | eventName | string | 公演名 |
 | startsAt | datetime | 開演日時（タイムゾーン付きで保持。表示は利用者のローカル時刻） |
 | venue | string | 会場名 |
-| site | string | 予約サイト名（例：TicketDive、LivePocket、CoRich） |
+| site | string | 予約サイト名（例：TicketDive、LivePocket、TIGET、CoRich） |
 | amountYen | integer \| null | 金額（円）。メールに無い場合は null（§4） |
 | seat | string \| null | 座席・整理番号・券種など |
 | orderNumber | string \| null | 注文番号・申込ID・予約番号。重複判定に使う（§4） |
@@ -135,8 +135,10 @@
 ### 4.1 対象メールと流れ
 
 - 対象は、予約サイトからの**申込完了・購入完了メール**。
-  例：TicketDive、LivePocket、イープラス、チケットぴあ、ローチケ、
-  CoRich（コーリッチ）など。
+  例：TicketDive、LivePocket、TIGET、イープラス、チケットぴあ、ローチケ、
+  CoRich（コーリッチ）など。対象サイトの漏れは取りこぼしに直結する
+  （実際にTIGETが対象外で1件漏れた）。自分が使う予約サイトをすべて
+  列挙すること。
 - アシスタントがメール本文から公演名・開演日時・会場・予約サイト・金額・
   座席／整理番号・注文番号・備考・チケットページURL・元メールの
   GmailメッセージIDを読み取り、`importtickets` アクションで一括登録する。
@@ -151,6 +153,8 @@
   （申込完了メール内のURLと一致する）。
 - LivePocket：購入完了メール本文内のイベントページURL
   （`https://livepocket.jp/e/<slug>`）。無ければマイページURL。
+- TIGET：購入完了メール本文内のイベントページURL
+  （`https://tiget.net/events/<id>`）。
 - CoRich：メール本文内の劇団ページURL
   （`https://stage.corich.jp/troupe/<id>`）。予約ごとのURLはメールに無い。
 - イープラス・ぴあ・ローチケ：メール本文内のチケット確認ページURL。
