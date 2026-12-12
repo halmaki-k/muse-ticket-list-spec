@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - TIGET as a covered booking site (event page URL form
   `https://tiget.net/events/<id>`), with a note that a missing site in the
   scan list silently drops tickets — one real ticket was missed this way.
+- PayLove as a covered booking site (ticket URL form
+  `https://paylove.org/tickets/<id>`; the venue is absent from the
+  purchase email and must be filled in from the event name). A second
+  real ticket was missed the same way.
 
 ## [1.0.0] - 2026-12-09
 

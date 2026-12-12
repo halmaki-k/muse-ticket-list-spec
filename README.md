@@ -29,7 +29,7 @@ build an equivalent ticket list Space in your environment.
 
 - **Gmail-driven registration.** There is deliberately **no manual add UI**.
   The assistant reads application-complete emails (TicketDive, LivePocket,
-  TIGET, e-plus, Pia, Lawson Ticket, CoRich, etc.) and imports them via server
+  TIGET, PayLove, e-plus, Pia, Lawson Ticket, CoRich, etc.) and imports them via server
   actions, typically from a scheduled morning job. Tickets accumulate and
   are never auto-deleted; finished events stay as history.
 - **Duplicate protection.** Imports are deduplicated by booking site +
