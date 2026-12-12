@@ -135,9 +135,9 @@
 ### 4.1 対象メールと流れ
 
 - 対象は、予約サイトからの**申込完了・購入完了メール**。
-  例：TicketDive、LivePocket、TIGET、イープラス、チケットぴあ、ローチケ、
-  CoRich（コーリッチ）など。対象サイトの漏れは取りこぼしに直結する
-  （実際にTIGETが対象外で1件漏れた）。自分が使う予約サイトをすべて
+  例：TicketDive、LivePocket、TIGET、PayLove、イープラス、チケットぴあ、
+  ローチケ、CoRich（コーリッチ）など。対象サイトの漏れは取りこぼしに直結する
+  （実際にTIGETとPayLoveが対象外で各1件漏れた）。自分が使う予約サイトをすべて
   列挙すること。
 - アシスタントがメール本文から公演名・開演日時・会場・予約サイト・金額・
   座席／整理番号・注文番号・備考・チケットページURL・元メールの
@@ -155,6 +155,9 @@
   （`https://livepocket.jp/e/<slug>`）。無ければマイページURL。
 - TIGET：購入完了メール本文内のイベントページURL
   （`https://tiget.net/events/<id>`）。
+- PayLove：購入完了メール本文内のチケット表示URL
+  （`https://paylove.org/tickets/<id>`）。会場はメールに無いため、
+  イベント名から補う。
 - CoRich：メール本文内の劇団ページURL
   （`https://stage.corich.jp/troupe/<id>`）。予約ごとのURLはメールに無い。
 - イープラス・ぴあ・ローチケ：メール本文内のチケット確認ページURL。
