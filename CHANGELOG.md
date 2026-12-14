@@ -16,6 +16,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `https://paylove.org/tickets/<id>`; the venue is absent from the
   purchase email and must be filled in from the event name). A second
   real ticket was missed the same way.
+- Offline display (SPEC §10.3): the ticket list, timetables, travel
+  plans, and favorites are cached on the device on every online open
+  and shown immediately on the next open while fresh data loads in the
+  background. With no signal, the last saved content is shown with a
+  banner stating when it was saved; NOW highlighting and the current
+  time keep following the device clock. Opening the page itself with
+  no signal depends on the host app's cache, so users are advised to
+  open it once before heading to the venue.
 
 ## [1.0.0] - 2026-12-09
 
